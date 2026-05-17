@@ -48,11 +48,11 @@ This project started from an existing packaged Flappy Bird-style Unity build and
 
 ## Project Structure
 
-- [index.html](C:/Users/hp/Desktop/pdf/Flappy Bird/index.html)
+- [index.html]
   - Main page markup and game container.
-- [styles.css](C:/Users/hp/Desktop/pdf/Flappy Bird/styles.css)
+- [styles.css]
   - Layout, responsive behavior, overlays, and visual styling.
-- [game.js](C:/Users/hp/Desktop/pdf/Flappy Bird/game.js)
+- [game.js]
   - Core gameplay logic and canvas drawing code.
 - `Flappy Bird.exe`, `Flappy Bird_Data/`, `MonoBleedingEdge/`
   - Original packaged desktop build kept in the repository for reference.
@@ -61,7 +61,7 @@ This project started from an existing packaged Flappy Bird-style Unity build and
 
 Since this is a static web project, you can run it in either of these ways:
 
-1. Open [index.html](C:/Users/hp/Desktop/pdf/Flappy Bird/index.html) directly in a browser.
+1. Open [index.html] directly in a browser.
 2. Serve the folder with any static server and open the local URL.
 
 ## Deployment Options
